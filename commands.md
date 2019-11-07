@@ -1,2 +1,3 @@
-[<Back](mainpage) # Commands
+[<Back](Home)] # Commands
+
 /admingui - opens up a gui
